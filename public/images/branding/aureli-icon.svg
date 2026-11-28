@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="aureli_grad_1" x1="12" y1="36" x2="38" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#783BFF" />
+      <stop offset="100%" stop-color="#C4A3FF" />
+    </linearGradient>
+    <linearGradient id="aureli_grad_2" x1="6" y1="42" x2="26" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5B21B6" />
+      <stop offset="100%" stop-color="#9333EA" />
+    </linearGradient>
+    <filter id="aureli_glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#783BFF" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <g filter="url(#aureli_glow)">
+    <!-- Back Leaf / Secondary Petal -->
+    <path d="M12 40 C 6 32, 10 20, 24 16 C 26 26, 22 36, 12 40 Z" fill="url(#aureli_grad_2)" />
+    <!-- Main Leaf / Primary Petal -->
+    <path d="M18 42 C 22 28, 30 10, 39 8 C 42 18, 34 36, 18 42 Z" fill="url(#aureli_grad_1)" />
+  </g>
+</svg>
+

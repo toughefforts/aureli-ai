@@ -1,0 +1,271 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id             String                   @id @default(cuid())
+  name           String?
+  email          String                   @unique @db.VarChar(191)
+  passwordHash   String?                  @db.VarChar(255)
+  avatar         String?                  @db.Text
+  role           String                   @default("USER") @db.VarChar(30)
+  createdAt      DateTime                 @default(now())
+  updatedAt      DateTime                 @updatedAt
+  conversations  Conversation[]
+  settings       UserSettings?
+  savedItems     SavedItem[]
+  usage          AiUsage[]
+  images         GeneratedImage[]
+  files          UploadedFile[]
+  subscription   Subscription?
+  credentials    UserProviderCredential[]
+  searchHistory  SearchHistory[]
+  savedResponses SavedResponse[]
+  transactions   Transaction[]
+  memories       UserMemory[]
+  feedbacks      UserFeedback[]
+  googleId       String?                  @db.VarChar(255)
+  resetToken     String?                  @db.VarChar(255)
+  resetTokenExpiry DateTime?
+}
+
+model Conversation {
+  id        String    @id @default(cuid())
+  userId    String
+  title     String    @db.VarChar(255)
+  model     String    @default("NEXUS v1.0.0") @db.VarChar(100)
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messages  Message[]
+
+  @@index([userId, updatedAt])
+}
+
+model Message {
+  id             String       @id @default(cuid())
+  conversationId String
+  role           String       @db.VarChar(30)
+  content        String       @db.LongText
+  model          String?      @db.VarChar(100)
+  attachments    Json?
+  feedback       String?      @db.VarChar(20)
+  createdAt      DateTime     @default(now())
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId, createdAt])
+}
+
+model UserProviderCredential {
+  id                String    @id @default(cuid())
+  userId            String
+  provider          String    @db.VarChar(50) // 'gemini', 'openai', 'anthropic', 'groq'
+  encryptedApiKey   String    @db.Text
+  encryptionVersion Int       @default(1)
+  isActive          Boolean   @default(true)
+  lastTestedAt      DateTime?
+  connectionStatus  String    @default("UNTESTED") @db.VarChar(50) // 'CONNECTED', 'FAILED', 'UNTESTED'
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+  user              User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, provider])
+  @@index([userId, provider])
+}
+
+model UserSettings {
+  id             String   @id @default(cuid())
+  userId         String   @unique
+  preferredModel String   @default("gemini-2.5-flash") @db.VarChar(100)
+  theme          String   @default("dark") @db.VarChar(20)
+  language       String   @default("en") @db.VarChar(20)
+  notifications  Boolean  @default(true)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model SavedResponse {
+  id        String   @id @default(cuid())
+  userId    String
+  title     String   @db.VarChar(255)
+  content   String   @db.LongText
+  model     String?  @db.VarChar(100)
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model SavedItem {
+  id        String   @id @default(cuid())
+  userId    String
+  title     String   @db.VarChar(255)
+  content   String   @db.LongText
+  type      String   @db.VarChar(50)
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, type, createdAt])
+}
+
+model SearchHistory {
+  id        String         @id @default(cuid())
+  userId    String
+  query     String         @db.VarChar(500)
+  createdAt DateTime       @default(now())
+  user      User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  sources   SearchSource[]
+
+  @@index([userId, createdAt])
+}
+
+model SearchSource {
+  id              String        @id @default(cuid())
+  searchHistoryId String
+  title           String        @db.VarChar(500)
+  url             String        @db.Text
+  snippet         String?       @db.Text
+  searchHistory   SearchHistory @relation(fields: [searchHistoryId], references: [id], onDelete: Cascade)
+
+  @@index([searchHistoryId])
+}
+
+model GeneratedImage {
+  id          String   @id @default(cuid())
+  userId      String
+  prompt      String   @db.LongText
+  imageUrl    String   @db.Text
+  cleanUrl    String?  @db.Text
+  pngUrl      String?  @db.Text
+  cleanPngUrl String?  @db.Text
+  model       String?  @db.VarChar(100)
+  provider    String   @db.VarChar(80)
+  dimensions  String?  @db.VarChar(50)
+  aspectRatio String?  @db.VarChar(20)
+  format      String?  @default("jpg") @db.VarChar(20)
+  status      String   @default("COMPLETED") @db.VarChar(30)
+  createdAt   DateTime @default(now())
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model UploadedFile {
+  id        String   @id @default(cuid())
+  userId    String
+  fileName  String   @db.VarChar(255)
+  fileUrl   String   @db.Text
+  mimeType  String   @db.VarChar(150)
+  fileSize  Int
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model AiUsage {
+  id            String   @id @default(cuid())
+  userId        String
+  provider      String   @db.VarChar(80)
+  model         String   @db.VarChar(100)
+  inputTokens   Int      @default(0)
+  outputTokens  Int      @default(0)
+  requestStatus String   @db.VarChar(30)
+  createdAt     DateTime @default(now())
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model Subscription {
+  id                 String    @id @default(cuid())
+  userId             String    @unique
+  plan               String    @default("FREE") @db.VarChar(30)
+  status             String    @default("ACTIVE") @db.VarChar(30)
+  currentPeriodStart DateTime?
+  currentPeriodEnd   DateTime?
+  createdAt          DateTime  @default(now())
+  user               User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Transaction {
+  id            String   @id @default(cuid())
+  userId        String
+  amount        Float
+  currency      String   @default("INR") @db.VarChar(10)
+  plan          String   @db.VarChar(50)
+  billingCycle  String   @default("monthly") @db.VarChar(20)
+  provider      String   @default("razorpay") @db.VarChar(30)
+  orderId       String?  @db.VarChar(255)
+  paymentId     String?  @db.VarChar(255)
+  signature     String?  @db.VarChar(255)
+  status        String   @default("SUCCESS") @db.VarChar(30)
+  invoiceNumber String?  @db.VarChar(100)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([orderId])
+}
+
+model UserMemory {
+  id         String   @id @default(cuid())
+  userId     String
+  key        String   @db.VarChar(100)
+  value      String   @db.LongText
+  category   String   @default("general") @db.VarChar(50) // 'working', 'preference', 'project', 'knowledge'
+  confidence Float    @default(1.0)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, key])
+  @@index([userId, category])
+}
+
+model KnowledgeEntry {
+  id        String   @id @default(cuid())
+  title     String   @db.VarChar(255)
+  content   String   @db.LongText
+  category  String   @default("general") @db.VarChar(50)
+  tags      String?  @db.VarChar(255)
+  source    String?  @db.VarChar(255)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([category])
+}
+
+model UserFeedback {
+  id             String   @id @default(cuid())
+  userId         String?
+  conversationId String?  @db.VarChar(100)
+  messageId      String?  @db.VarChar(100)
+  rating         String   @db.VarChar(20) // 'thumbs_up', 'thumbs_down'
+  feedback       String?  @db.Text
+  createdAt      DateTime @default(now())
+  user           User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([conversationId])
+  @@index([rating])
+}
+
+model AgentAudit {
+  id        String   @id @default(cuid())
+  agentName String   @default("NEXUS") @db.VarChar(50)
+  version   String   @default("1.0.0") @db.VarChar(20)
+  action    String   @db.VarChar(100)
+  status    String   @db.VarChar(30)
+  details   String?  @db.LongText
+  createdAt DateTime @default(now())
+
+  @@index([agentName, version])
+  @@index([createdAt])
+}

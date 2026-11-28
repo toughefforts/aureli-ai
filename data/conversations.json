@@ -1,0 +1,332 @@
+[
+  {
+    "id": "session-1795708704367",
+    "userId": "cmwp4jd3v0000btpknac5nt9q",
+    "title": "hi",
+    "model": "NEXUS v1.0.0",
+    "updatedAt": "2026-11-26T15:58:37.359Z",
+    "createdAt": "2026-11-26T15:58:27.917Z",
+    "messages": [
+      {
+        "id": "msg-1795708707062",
+        "role": "user",
+        "content": "hi",
+        "timestamp": "09:28 PM"
+      },
+      {
+        "id": "msg-1795708707063",
+        "role": "assistant",
+        "content": "Hello! I'm NEXUS v2.0.0 on Aureli, built by Sachin Sharma.\n\nI'm ready to help—ask me anything about science, coding, system architecture, math, general knowledge, or 4K visual creation!",
+        "timestamp": "09:28 PM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      },
+      {
+        "id": "msg-1795708710123",
+        "role": "user",
+        "content": "who are you",
+        "timestamp": "09:28 PM"
+      },
+      {
+        "id": "msg-1795708710124",
+        "role": "assistant",
+        "content": "Hello! I'm **NEXUS v2.0.0**, your intelligent AI companion inside **AURELI**.\n\nI am an autonomous agentic intelligence combining deep analytical reasoning, multi-step problem solving, production-grade code architecture, high-fidelity visual synthesis, and persistent contextual memory.\n\nHow can I assist you with your project, architecture, or inquiry today?",
+        "timestamp": "09:28 PM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      },
+      {
+        "id": "msg-1795708715253",
+        "role": "user",
+        "content": "what is google",
+        "timestamp": "09:28 PM"
+      },
+      {
+        "id": "msg-1795708715254",
+        "role": "assistant",
+        "content": "### Google — Core Concept & Architecture Mechanics\n\nHere is a comprehensive, point-wise deep dive into **Google**, designed to give you both conceptual clarity and practical insight:\n\n#### 1. Core Definition & Overview\nGoogle LLC is an American multinational technology corporation focused on information technology, online advertising, search engine technology, email, cloud computing, software, quantum computing, e-commerce, consumer electronics, and artificial intelligence (AI). It has been referred to as \"the most powerful company in the world\" by the BBC, and is one of the world's most valuable brands. Google's parent company, Al\n\n#### 2. Detailed Mechanics & Key Insights\n1. **Key Dimension 1:** Google Blogger – American online content management system.\n2. **Key Dimension 2:** Google Confirms November 2026 Core Update Is Complete - Search Engine Journal — Reported by Search Engine Journal.\n3. **Key Dimension 3:** Google Search is a search engine operated by Google. Launched in 1998 as the company's inaugural product and mostly developed by the company's co-founders, Larry Page and Sergey Brin, it allows users to search for information by entering keywords or queries into a search box on its website or applications, with results indexed by PageRank and other proprietary algorithms. Its homepage is recognized for its minimalist\n4. **Key Dimension 4:** Google Category\n\n#### 3. Strategic Trade-Offs & Best Practices\n1. **Design Discipline:** Every system involves balancing simplicity, latency, and flexibility—choose based on concrete constraints.\n2. **Verification First:** Validate core assumptions early with small, measurable experiments before scaling up.\n3. **Cross-Domain Leverage:** These principles transfer cleanly across modern software, AI, and analytical workflows.\n\n#### 4. Next Steps\nLet me know if you would like a complete runnable code example, a side-by-side comparison table, or a step-by-step implementation guide for **\"what is google\"**.",
+        "timestamp": "09:28 PM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      }
+    ]
+  },
+  {
+    "id": "session-1795708379594",
+    "userId": "cmwp4jd3v0000btpknac5nt9q",
+    "title": "what is the deputy",
+    "model": "NEXUS v1.0.0",
+    "updatedAt": "2026-11-26T15:56:57.976Z",
+    "createdAt": "2026-11-26T15:54:28.617Z",
+    "messages": [
+      {
+        "id": "msg-1795708465298",
+        "role": "user",
+        "content": "what is the deputy",
+        "timestamp": "09:24 PM"
+      },
+      {
+        "id": "msg-1795708465299",
+        "role": "assistant",
+        "content": "### Deputy — Core Concept & Architecture Mechanics\n\nExploring **\"what is the deputy\"** from first principles reveals why **Deputy** is central to modern systems and workflows:\n\n#### 1. Core Definition & Overview\nThe title of deputy often refers to a person given authorization to act on behalf of a higher-ranking individual in case of absences or vacancies, the title itself is oftentimes accompanied by the title or rank of their superior as is the case in 'Deputy Commissioner'. Deputies are associated with positions of authority within political, legal and executive contexts. A deputy may also refer to a person whose rank is\n\n#### 2. Detailed Mechanics & Key Insights\n1. **Key Dimension 1:** In Moscow, the deputy commander-in-chief of the Russian Aerospace Forces, Grekhov, was arrested: what he is accused of - Українські Національні Новини (УНН) — Reported by Українські Національні Новини (УНН).\n2. **Key Dimension 2:** The deputy prime minister of the United Kingdom is an honorific title given to a minister of the Crown and a member of the British Cabinet, normally to signify a very senior minister, the deputy leader of the governing party, or a key political ally of the prime minister.\n3. **Key Dimension 3:** Law enforcement occupations\n4. **Key Dimension 4:** Government occupations\n\n#### 3. Key Advantages & Practical Implications\n1. **Conceptual Clarity:** Understanding the underlying model prevents guesswork and accelerates problem-solving.\n2. **Operational Reliability:** Applying structured boundaries and proven patterns minimizes edge-case failures in production.\n3. **Scalable Execution:** Combining foundational theory with iterative testing yields dependable, high-performance results.\n\n#### 4. Next Steps\nLet me know if you would like a complete runnable code example, a side-by-side comparison table, or a step-by-step implementation guide for **\"what is the deputy\"**.",
+        "timestamp": "09:24 PM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      },
+      {
+        "id": "msg-1795708493223",
+        "role": "user",
+        "content": "what is chat GPT",
+        "timestamp": "09:24 PM"
+      },
+      {
+        "id": "msg-1795708493224",
+        "role": "assistant",
+        "content": "### ChatGPT (OpenAI) — System Architecture & Capabilities\n\n**ChatGPT** is a state-of-the-art conversational artificial intelligence system developed by **OpenAI**, built upon the **Generative Pre-trained Transformer (GPT)** model family.\n\n#### Key Architectural Foundations:\n1. **Autoregressive Transformer Decoder**: Operates via causal multi-head self-attention mechanisms that predict the conditional probability distribution of subsequent tokens given an input context window.\n2. **Two-Stage Training Pipeline**:\n   - **Self-Supervised Pre-Training**: Unsupervised learning across massive web-scale text and source code datasets to build internal world models and linguistic representations.\n   - **Post-Training & Alignment**: Supervised Fine-Tuning (SFT), Reinforcement Learning from Human Feedback (RLHF), and Direct Preference Optimization (DPO) to enforce intent adherence and safety bounds.\n3. **Evolutionary Milestones**:\n   - **GPT-3.5** (Nov 2022): Democratized conversational zero-shot and few-shot reasoning.\n   - **GPT-4 & GPT-4o** (2023–2024): Introduced native multimodal vision, audio, high-speed inference, and 128k context windows.\n   - **o1 & o3-mini** (2024–2025): Reinforcement learning reasoning models with test-time compute scaling and dynamic chain-of-thought verification.\n\n#### Production SDK Integration Example:\n```typescript\nimport OpenAI from 'openai';\n\nconst client = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });\n\nexport async function generateChatResponse(prompt: string) {\n  const completion = await client.chat.completions.create({\n    model: 'gpt-4o',\n    messages: [\n      { role: 'system', content: 'You are an elite software architect.' },\n      { role: 'user', content: prompt },\n    ],\n    temperature: 0.2,\n  });\n\n  return completion.choices[0].message.content;\n}\n```\n\n*Within AURELI AI, users can seamlessly toggle between ChatGPT (GPT-4o), Claude 3.5 Sonnet, Google Gemini 2.0 Flash, and the autonomous NEXUS v2.0.0 cognitive engine.*",
+        "timestamp": "09:24 PM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      },
+      {
+        "id": "msg-1795708568958",
+        "role": "user",
+        "content": "what is the charge GPT",
+        "timestamp": "09:26 PM"
+      },
+      {
+        "id": "msg-1795708568959",
+        "role": "assistant",
+        "content": "### OpenAI — Core Concept & Architecture Mechanics\n\nHere is a comprehensive, point-wise deep dive into **OpenAI**, designed to give you both conceptual clarity and practical insight:\n\n#### 1. Core Definition & Overview\nOpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transformer (GPT) series of large language models.\n\n#### 2. Detailed Mechanics & Key Insights\n1. **Key Dimension 1:** ChatGPT Credits: What They Cost and How They Work - Fello AI — Reported by Fello AI.\n2. **Key Dimension 2:** Advancing the price-performance frontier with GPT-5.6 - OpenAI — Reported by OpenAI.\n3. **Key Dimension 3:** A large language model (LLM) is a machine learning model trained on a vast amount of text for natural language processing tasks, especially language generation. LLMs can typically generate, summarize, translate, and analyze text in many contexts. They are the basis for many modern chatbots, such as ChatGPT, Claude, Vibe, Gemini, Grok, Qwen, DeepSeek and writing assistants such as Grammarly.\n4. **Key Dimension 4:** Calculate Real ChatGPT API Cost for GPT-5.6 Sol, Terra, and Luna - Themeisle — Reported by Themeisle.\n\n#### 3. Strategic Trade-Offs & Best Practices\n1. **Design Discipline:** Every system involves balancing simplicity, latency, and flexibility—choose based on concrete constraints.\n2. **Verification First:** Validate core assumptions early with small, measurable experiments before scaling up.\n3. **Cross-Domain Leverage:** These principles transfer cleanly across modern software, AI, and analytical workflows.\n\n#### 4. Next Steps\nLet me know if you would like a complete runnable code example, a side-by-side comparison table, or a step-by-step implementation guide for **\"what is the charge GPT\"**.",
+        "timestamp": "09:26 PM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      },
+      {
+        "id": "msg-1795708581060",
+        "role": "user",
+        "content": "who are you",
+        "timestamp": "09:26 PM"
+      },
+      {
+        "id": "msg-1795708581061",
+        "role": "assistant",
+        "content": "Hello! I'm **NEXUS v2.0.0**, your intelligent AI companion inside **AURELI**.\n\nI am an autonomous agentic intelligence combining deep analytical reasoning, multi-step problem solving, production-grade code architecture, high-fidelity visual synthesis, and persistent contextual memory.\n\nHow can I assist you with your project, architecture, or inquiry today?",
+        "timestamp": "09:26 PM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      },
+      {
+        "id": "msg-1795708588590",
+        "role": "user",
+        "content": "who are you",
+        "timestamp": "09:26 PM"
+      },
+      {
+        "id": "msg-1795708588591",
+        "role": "assistant",
+        "content": "Hello! I'm **NEXUS v2.0.0**, your intelligent AI companion inside **AURELI**.\n\nI am an autonomous agentic intelligence combining deep analytical reasoning, multi-step problem solving, production-grade code architecture, high-fidelity visual synthesis, and persistent contextual memory.\n\nHow can I assist you with your project, architecture, or inquiry today?",
+        "timestamp": "09:26 PM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      },
+      {
+        "id": "msg-1795708599039",
+        "role": "user",
+        "content": "give another answer",
+        "timestamp": "09:26 PM"
+      },
+      {
+        "id": "msg-1795708599040",
+        "role": "assistant",
+        "content": "### Pick another protein — Deep Multi-Perspective Analysis\n\nHere is a comprehensive, point-wise deep dive into **Pick another protein**, designed to give you both conceptual clarity and practical insight:\n\n#### 1. Core Definition & Overview\n\"Pick another protein?\" is a phrase from an American political advertisement produced by the campaign of Democratic nominee Scott Colom during his race against Republican incumbent Cindy Hyde-Smith in the 2026 United States Senate election in Mississippi.\n\n#### 2. Detailed Mechanics & Key Insights\n1. **Key Dimension 1:** How to know if you can trust an AI’s answer to your question - The Conversation — Reported by The Conversation.\n2. **Key Dimension 2:** ‘Pick another protein’: A cattle rancher senator’s answer on beef prices could give Democrats their first Mississippi Senate win since 1982 - Fortune — Reported by Fortune.\n3. **Key Dimension 3:** Another Simple Favor is a 2025 American black comedy mystery film directed by Paul Feig from a screenplay by Jessica Sharzer and Laeta Kalogridis. It is the sequel to A Simple Favor (2018), which in turn is based on the 2017 novel by Darcey Bell. Anna Kendrick, Blake Lively, Henry Golding, Andrew Rannells, Bashir Salahuddin, Kelly McCormack, Joshua Satine, and Ian Ho reprise their roles from the first film, with Mich\n4. **Key Dimension 4:** Types of Unsolicited Advice That Cause Stress - Verywell Mind — Reported by Verywell Mind.\n\n#### 3. Strategic Trade-Offs & Best Practices\n1. **Design Discipline:** Every system involves balancing simplicity, latency, and flexibility—choose based on concrete constraints.\n2. **Verification First:** Validate core assumptions early with small, measurable experiments before scaling up.\n3. **Cross-Domain Leverage:** These principles transfer cleanly across modern software, AI, and analytical workflows.\n\n#### 4. Next Steps\nLet me know if you would like a complete runnable code example, a side-by-side comparison table, or a step-by-step implementation guide for **\"give another answer\"**.",
+        "timestamp": "09:26 PM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      },
+      {
+        "id": "msg-1795708610546",
+        "role": "user",
+        "content": "1",
+        "timestamp": "09:26 PM"
+      },
+      {
+        "id": "msg-1795708610547",
+        "role": "assistant",
+        "content": "### Deep Multi-Perspective Analysis — Actionable Strategy & Execution Blueprint\n\nActive System Context: **Application Programming Interface (API)**\n\nTo gain complete clarity on **\"1\"**, here is a structured, point-wise deep dive from first principles:\n\n#### 1. Core Foundation & Conceptual Clarity\n1. **Primary Objective:** Every effective solution starts by isolating the core invariant—what must remain true regardless of scale or input variation.\n2. **Boundary Definition:** Establishing explicit contracts eliminates ambiguity and prevents cascading errors downstream.\n\n#### 2. Internal Mechanics & Execution Flow\n1. **Modular Decomposition:** Splitting complex behavior into decoupled, single-responsibility units improves testability and maintainability.\n2. **Deterministic Validation:** Checking edge cases and invalid states at the boundary ensures predictable execution under load.\n3. **Resource & Latency Discipline:** Favoring non-blocking paths and bounded memory keeps responsiveness consistently fast.\n\n#### 3. Key Advantages & Trade-Offs\n1. **Maintainability vs. Speed of Setup:** Investing in clean structure upfront dramatically reduces long-term debugging cost.\n2. **Resilience:** Explicit fallback paths and error boundaries prevent single-point failures from degrading the entire workflow.\n\n#### 4. Next Steps\nLet me know if you want a **production-ready code implementation**, a **comparative trade-off matrix**, or a **step-by-step tutorial** tailored specifically to **\"1\"**.",
+        "timestamp": "09:26 PM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      },
+      {
+        "id": "msg-1795708617543",
+        "role": "user",
+        "content": "1",
+        "timestamp": "09:26 PM"
+      },
+      {
+        "id": "msg-1795708617544",
+        "role": "assistant",
+        "content": "### Deep Multi-Perspective Analysis — Actionable Strategy & Execution Blueprint\n\nActive System Context: **Application Programming Interface (API)**\n\nTo gain complete clarity on **\"1\"**, here is a structured, point-wise deep dive from first principles:\n\n#### 1. Core Foundation & Conceptual Clarity\n1. **Primary Objective:** Every effective solution starts by isolating the core invariant—what must remain true regardless of scale or input variation.\n2. **Boundary Definition:** Establishing explicit contracts eliminates ambiguity and prevents cascading errors downstream.\n\n#### 2. Internal Mechanics & Execution Flow\n1. **Modular Decomposition:** Splitting complex behavior into decoupled, single-responsibility units improves testability and maintainability.\n2. **Deterministic Validation:** Checking edge cases and invalid states at the boundary ensures predictable execution under load.\n3. **Resource & Latency Discipline:** Favoring non-blocking paths and bounded memory keeps responsiveness consistently fast.\n\n#### 3. Key Advantages & Trade-Offs\n1. **Maintainability vs. Speed of Setup:** Investing in clean structure upfront dramatically reduces long-term debugging cost.\n2. **Resilience:** Explicit fallback paths and error boundaries prevent single-point failures from degrading the entire workflow.\n\n#### 4. Next Steps\nLet me know if you want a **production-ready code implementation**, a **comparative trade-off matrix**, or a **step-by-step tutorial** tailored specifically to **\"1\"**.",
+        "timestamp": "09:26 PM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      }
+    ]
+  },
+  {
+    "id": "eval_convo_1795461580429",
+    "userId": "cmwtngbrf0009bt8k7kcwcvws",
+    "title": "Master Evaluation Conversation",
+    "model": "Gemini 3.1",
+    "updatedAt": "2026-11-23T19:19:40.450Z",
+    "createdAt": "2026-11-23T19:19:40.450Z",
+    "messages": []
+  },
+  {
+    "id": "eval_convo_1795327342870",
+    "userId": "cmwrfj6w60009bte06waabdho",
+    "title": "Master Evaluation Conversation",
+    "model": "Gemini 3.1",
+    "updatedAt": "2026-11-22T06:02:22.875Z",
+    "createdAt": "2026-11-22T06:02:22.875Z",
+    "messages": []
+  },
+  {
+    "id": "eval_convo_1795325959100",
+    "userId": "cmwrepali0007bt64rrrs3hxf",
+    "title": "Master Evaluation Conversation",
+    "model": "Gemini 3.1",
+    "updatedAt": "2026-11-22T05:39:20.745Z",
+    "createdAt": "2026-11-22T05:39:20.745Z",
+    "messages": []
+  },
+  {
+    "id": "session-1795239732698",
+    "userId": "cmwp4jd3v0000btpknac5nt9q",
+    "title": "hi",
+    "model": "NEXUS v1.0.0",
+    "updatedAt": "2026-11-21T05:42:46.260Z",
+    "createdAt": "2026-11-21T05:42:21.298Z",
+    "messages": [
+      {
+        "id": "msg-1795239736112",
+        "role": "user",
+        "content": "hi",
+        "timestamp": "11:12 AM"
+      },
+      {
+        "id": "msg-1795239736113",
+        "role": "assistant",
+        "content": "### Direct Analysis & Solution\n\nIn direct response to: **\"hi\"**\n\n1. **Direct Answer**: The most effective approach addresses this requirement by establishing clean modularity, verifying inputs, and adhering to standard best practices.\n2. **Key Execution Details**: Ensure explicit state boundaries, rigorous error mitigation, and clear separation of concerns.\n3. **Recommendation**: You can request specific code implementations, step-by-step guides, or alternative architectural configurations anytime.",
+        "timestamp": "11:12 AM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      },
+      {
+        "id": "msg-1795239748766",
+        "role": "user",
+        "content": "hello guys",
+        "timestamp": "11:12 AM"
+      },
+      {
+        "id": "msg-1795239748767",
+        "role": "assistant",
+        "content": "### Direct Analysis & Solution\n\nIn direct response to: **\"hello guys\"**\n\n1. **Direct Answer**: The most effective approach addresses this requirement by establishing clean modularity, verifying inputs, and adhering to standard best practices.\n2. **Key Execution Details**: Ensure explicit state boundaries, rigorous error mitigation, and clear separation of concerns.\n3. **Recommendation**: You can request specific code implementations, step-by-step guides, or alternative architectural configurations anytime.",
+        "timestamp": "11:12 AM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      },
+      {
+        "id": "msg-1795239752653",
+        "role": "user",
+        "content": "who are you",
+        "timestamp": "11:12 AM"
+      },
+      {
+        "id": "msg-1795239752654",
+        "role": "assistant",
+        "content": "Hello! I'm **NEXUS (v1.0.0)**, your intelligent AI companion inside **AURELI**.\n\nI am an autonomous agentic intelligence combining deep analytical reasoning, multi-step problem solving, production-grade code architecture, high-fidelity visual synthesis, and persistent contextual memory.\n\nHow can I assist you with your project, architecture, or inquiry today?",
+        "timestamp": "11:12 AM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      },
+      {
+        "id": "msg-1795239766096",
+        "role": "user",
+        "content": "what is google",
+        "timestamp": "11:12 AM"
+      },
+      {
+        "id": "msg-1795239766097",
+        "role": "assistant",
+        "content": "### Direct Analysis & Solution\n\nIn direct response to: **\"what is google\"**\n\n1. **Direct Answer**: The most effective approach addresses this requirement by establishing clean modularity, verifying inputs, and adhering to standard best practices.\n2. **Key Execution Details**: Ensure explicit state boundaries, rigorous error mitigation, and clear separation of concerns.\n3. **Recommendation**: You can request specific code implementations, step-by-step guides, or alternative architectural configurations anytime.",
+        "timestamp": "11:12 AM",
+        "modelUsed": "NEXUS v1.0.0",
+        "isWebSearch": false
+      }
+    ]
+  },
+  {
+    "id": "eval_convo_1795238873370",
+    "userId": "cmwpyuvaf0007bty42d64m1rg",
+    "title": "Master Evaluation Conversation",
+    "model": "Gemini 3.1",
+    "updatedAt": "2026-11-21T05:27:53.482Z",
+    "createdAt": "2026-11-21T05:27:53.482Z",
+    "messages": []
+  },
+  {
+    "id": "eval_convo_1795238799798",
+    "userId": "cmwpyt4370000bty4yhnfv5nn",
+    "title": "Master Evaluation Conversation",
+    "model": "Gemini 3.1",
+    "updatedAt": "2026-11-21T05:26:42.290Z",
+    "createdAt": "2026-11-21T05:26:42.290Z",
+    "messages": []
+  },
+  {
+    "id": "convo_1795194227505",
+    "userId": "cmwp8agno002fbt6sk1jih6sg",
+    "title": "Quantum Algorithms Research",
+    "model": "Gemini 3.1",
+    "updatedAt": "2026-11-20T17:03:52.180Z",
+    "createdAt": "2026-11-20T17:03:52.180Z",
+    "messages": []
+  },
+  {
+    "id": "convo_1795193281116",
+    "userId": "cmwp7q59q000ubt6sxeanimya",
+    "title": "Quantum Algorithms Research",
+    "model": "Gemini 3.1",
+    "updatedAt": "2026-11-20T16:48:04.049Z",
+    "createdAt": "2026-11-20T16:48:04.049Z",
+    "messages": []
+  },
+  {
+    "id": "convo_1795192786303",
+    "userId": "cmwp7fjxj000nbt6szhp9tkph",
+    "title": "Quantum Algorithms Research",
+    "model": "Gemini 3.1",
+    "updatedAt": "2026-11-20T16:39:48.460Z",
+    "createdAt": "2026-11-20T16:39:48.460Z",
+    "messages": []
+  },
+  {
+    "id": "convo_1795192361092",
+    "userId": "cmwp76gus0007bt6sfnhxiacq",
+    "title": "Quantum Algorithms Research",
+    "model": "Gemini 3.1",
+    "updatedAt": "2026-11-20T16:32:42.016Z",
+    "createdAt": "2026-11-20T16:32:42.016Z",
+    "messages": []
+  },
+  {
+    "id": "convo_1795192113760",
+    "userId": "cmwp713j80000bt6s2klq7e7n",
+    "title": "Quantum Algorithms Research",
+    "model": "Gemini 3.1",
+    "updatedAt": "2026-11-20T16:28:35.615Z",
+    "createdAt": "2026-11-20T16:28:35.615Z",
+    "messages": []
+  }
+]

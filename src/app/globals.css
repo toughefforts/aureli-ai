@@ -1,0 +1,426 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+
+  /* ==================================================
+     AURELI PROFESSIONAL DESIGN SYSTEM TOKENS
+     Engineered for premium contrast, depth, and clarity
+     ================================================== */
+  --aureli-bg-primary: #090D1C;
+  --aureli-bg-secondary: #0D1326;
+  --aureli-bg-surface: #10162B;
+  --aureli-bg-card: #12182E;
+  --aureli-bg-card-elevated: #171E37;
+  --aureli-bg-input: #151C34;
+
+  --aureli-accent-primary: #783BFF;
+  --aureli-accent-hover: #6B2FE6;
+  --aureli-accent-secondary: #8E4BFF;
+  --aureli-accent-light: #C4A3FF;
+
+  --aureli-border-subtle: rgba(255, 255, 255, 0.08);
+  --aureli-border-medium: #303858;
+  --aureli-border-focus: #783BFF;
+
+  --aureli-text-primary: #F8F7FF;
+  --aureli-text-secondary: #A6ADC5;
+  --aureli-text-muted: #77809C;
+
+  --aureli-status-success: #10D99A;
+  --aureli-status-warning: #F59E0B;
+  --aureli-status-error: #EF4444;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--aureli-bg-primary);
+  color: var(--aureli-text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Locked viewport container for full-screen chat desktop layout */
+.app-viewport-locked {
+  height: 100dvh;
+  overflow: hidden;
+}
+
+/* Dark navy ambient background with physical light depth */
+.aureli-app-bg {
+  background:
+    radial-gradient(ellipse at 85% 5%, rgba(120, 59, 255, 0.12) 0%, transparent 40%),
+    radial-gradient(ellipse at 10% 95%, rgba(142, 75, 255, 0.08) 0%, transparent 35%),
+    radial-gradient(ellipse at 50% 45%, rgba(56, 189, 248, 0.03) 0%, transparent 50%),
+    #090D1C;
+}
+
+/* ==================================================
+   PREMIUM GLASSMORPHISM & MATERIAL SYSTEM
+   Apple-level refinement: subtle, crisp, and readable
+   ================================================== */
+
+.glass-nav {
+  background: rgba(9, 13, 28, 0.75);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.glass-card {
+  background: rgba(16, 22, 43, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5), inset 0 1px 0 0 rgba(255, 255, 255, 0.05);
+}
+
+.glass-card-hover {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-hover:hover {
+  transform: translateY(-3px);
+  background: rgba(23, 30, 55, 0.78);
+  border-color: rgba(120, 59, 255, 0.4);
+  box-shadow:
+    0 20px 40px -15px rgba(0, 0, 0, 0.6),
+    0 0 25px -5px rgba(120, 59, 255, 0.15),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.1);
+}
+
+.glass-card-elevated {
+  background: rgba(23, 30, 55, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 20px 50px -20px rgba(0, 0, 0, 0.7),
+    0 0 30px -10px rgba(120, 59, 255, 0.2),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-input {
+  background: rgba(21, 28, 52, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  transition: all 0.2s ease;
+}
+
+.glass-input:focus {
+  border-color: var(--aureli-accent-primary);
+  background: rgba(23, 30, 55, 0.9);
+  box-shadow: 0 0 0 3px rgba(120, 59, 255, 0.18);
+}
+
+/* Custom scrollbars for chat and code */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #303858;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #783BFF;
+}
+
+::selection {
+  background: rgba(120, 59, 255, 0.35);
+  color: #ffffff;
+}
+
+/* Focus styles for keyboard accessibility (layered so utility overrides like focus-visible:outline-none work cleanly) */
+@layer base {
+  button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--aureli-accent-light);
+    outline-offset: 2px;
+  }
+}
+
+/* ==================================================
+   AURELI PROSE & CHAT TYPOGRAPHY SYSTEM
+   Ensures robust paragraph margins, heading separation,
+   list indentation, and block-level spacing.
+   ================================================== */
+.prose-aureli {
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: #D6DAE8;
+  word-break: break-word;
+}
+
+.prose-aureli > *:first-child {
+  margin-top: 0 !important;
+}
+
+.prose-aureli > *:last-child {
+  margin-bottom: 0 !important;
+}
+
+.prose-aureli p {
+  margin-top: 0.85rem;
+  margin-bottom: 0.85rem;
+  line-height: 1.75;
+  color: #D6DAE8;
+}
+
+.prose-aureli h1,
+.prose-aureli h2,
+.prose-aureli h3,
+.prose-aureli h4 {
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-top: 1.4rem;
+  margin-bottom: 0.65rem;
+  line-height: 1.4;
+}
+
+.prose-aureli h1 {
+  font-size: 1.15rem;
+  border-bottom: 1px solid #303858;
+  padding-bottom: 0.35rem;
+}
+
+.prose-aureli h2 {
+  font-size: 1.05rem;
+}
+
+.prose-aureli h3 {
+  font-size: 0.95rem;
+  color: #C4A3FF;
+}
+
+.prose-aureli ul,
+.prose-aureli ol {
+  margin-top: 0.85rem;
+  margin-bottom: 0.85rem;
+  padding-left: 1.35rem;
+}
+
+.prose-aureli li {
+  margin-top: 0.35rem;
+  margin-bottom: 0.35rem;
+  line-height: 1.7;
+}
+
+.prose-aureli blockquote {
+  border-left: 3px solid #783BFF;
+  background: rgba(120, 59, 255, 0.06);
+  padding: 0.65rem 1rem;
+  margin: 1rem 0;
+  border-radius: 0 0.5rem 0.5rem 0;
+  color: #CBD3EA;
+  font-style: italic;
+}
+
+.prose-aureli hr {
+  margin: 1.35rem 0;
+  border: 0;
+  border-top: 1px solid #303858;
+}
+
+@keyframes slideUpFade {
+  0% {
+    opacity: 0;
+    transform: translateY(55%) scale(0.96);
+    filter: blur(5px);
+  }
+  14% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0px);
+  }
+  86% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-45%) scale(0.96);
+    filter: blur(5px);
+  }
+}
+
+.animate-slideUpFade {
+  animation: slideUpFade 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  will-change: transform, opacity, filter;
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+/* ==================================================
+   HUMANIZED EDITORIAL DESIGN UTILITIES
+   Warm depth, tactile specular rims, calm physics
+   ================================================== */
+
+.surface-editorial {
+  background: linear-gradient(180deg, rgba(19, 25, 48, 0.82) 0%, rgba(13, 18, 36, 0.92) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow:
+    0 12px 32px -12px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
+}
+
+.card-tactile {
+  background: linear-gradient(180deg, rgba(18, 24, 46, 0.78) 0%, rgba(12, 16, 33, 0.92) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow:
+    0 10px 28px -10px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
+  transition:
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease,
+    box-shadow 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.28s ease;
+}
+
+.card-tactile:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.14);
+  box-shadow:
+    0 20px 40px -16px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(196, 163, 255, 0.08),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.1);
+}
+
+.btn-tactile {
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.22s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.btn-tactile:hover {
+  transform: translateY(-1px);
+}
+
+.btn-tactile:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.input-tactile {
+  background: rgba(15, 21, 41, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.input-tactile:focus {
+  background: rgba(20, 27, 52, 0.95);
+  border-color: rgba(167, 139, 250, 0.55);
+  box-shadow: 0 0 0 3px rgba(120, 59, 255, 0.14), inset 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* ==================================================
+   LUXURY DARK EDITORIAL & TACTILE CARD ARCHITECTURE
+   AGENT.md Section 3.2 Design Standards
+   ================================================== */
+.card-tactile {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(13, 17, 23, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-tactile:hover {
+  transform: translateY(-3px);
+  border-color: rgba(120, 59, 255, 0.35);
+  box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.65), 0 0 24px -6px rgba(120, 59, 255, 0.2);
+}
+
+/* ==================================================
+   BOTTOM-TO-TOP CARD FILL HOVER ANIMATION & REVEAL
+   Smoothly sweeps gradient color upward on hover
+   ================================================== */
+.card-fill-hover {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.35s ease;
+}
+
+.card-fill-hover::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 0%;
+  background: linear-gradient(
+    180deg,
+    rgba(120, 59, 255, 0.26) 0%,
+    rgba(142, 75, 255, 0.18) 55%,
+    rgba(56, 189, 248, 0.12) 100%
+  );
+  transition: height 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.card-fill-hover:hover::before {
+  height: 100%;
+}
+
+.card-fill-hover:hover {
+  transform: translateY(-3px);
+  border-color: rgba(167, 139, 250, 0.45);
+  box-shadow:
+    0 20px 40px -15px rgba(0, 0, 0, 0.65),
+    0 0 28px -8px rgba(120, 59, 255, 0.25),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+}
+
+.card-fill-hover > *:not(.absolute) {
+  position: relative;
+  z-index: 1;
+}
+
+.card-reveal-content {
+  opacity: 0.78;
+  transform: translateY(4px);
+  transition: opacity 0.32s ease 0.06s, transform 0.32s cubic-bezier(0.22, 1, 0.36, 1) 0.06s;
+}
+
+.card-fill-hover:hover .card-reveal-content {
+  opacity: 1;
+  transform: translateY(0);
+}
