@@ -1,6 +1,6 @@
 <div align="center">
 
-# AURELI AI — `NEXUS v2.0.0`
+# AURELI AI — `NEXUS v1.0.0`
 
 ### *"Beyond Answers. Towards Intelligence."*
 
@@ -36,10 +36,10 @@
 
 ## Overview
 
-**AURELI AI** eliminates AI tool fragmentation by unifying deep multi-turn reasoning, live web grounding, 4K image generation, and real-time voice interaction inside a single, ultra-fast workspace powered by **`NEXUS v2.0.0`**.
+**AURELI AI** eliminates AI tool fragmentation by unifying deep multi-turn reasoning, live web grounding, 4K image generation, and real-time voice interaction inside a single, ultra-fast workspace powered by **`NEXUS v1.0.0`**.
 
 Unlike static FAQ wrappers or single-turn chatbots, AURELI is engineered with:
-- **Real LLM Streaming + Autonomous Fallback**: Connects directly to Google Gemini (`@google/genai`) when configured, with seamless failover to the built-in `NEXUS v2.0.0` Cognitive Synthesizer.
+- **Real LLM Streaming + Autonomous Fallback**: Connects directly to Google Gemini (`@google/genai`) when configured, with seamless failover to the built-in `NEXUS v1.0.0` Cognitive Synthesizer.
 - **Multilingual Fluency**: Natively understands and responds in **English**, **Hinglish** (Roman Hindi), and **Devanagari Hindi**—mirroring the user's language automatically.
 - **Zero-Lag 60/120 FPS UI**: Throttled Three.js WebGL rendering, `100dvh` locked chat shell, `requestAnimationFrame` auto-scrolling with manual scroll-up awareness, and tactile bottom-to-top card fill animations.
 
@@ -47,7 +47,7 @@ Unlike static FAQ wrappers or single-turn chatbots, AURELI is engineered with:
 
 ## Key Capabilities
 
-### 1. `NEXUS v2.0.0` Cognitive Chat & Reasoning Engine
+### 1. `NEXUS v1.0.0` Cognitive Chat & Reasoning Engine
 - **Context-Aware Multi-Turn Memory**: Resolves pronouns, tracks active topics and code blocks across turns, and persists user preferences.
 - **Non-Repetitive Multi-Angle Synthesis**: Dynamically rotates cognitive lenses (Architectural, First-Principles, Practical Analogy, Trade-Offs) so responses never feel canned or repetitive.
 - **Silent Multi-Source Grounding**: Queries Google Custom Search, Google News RSS, Wikipedia REST API, DuckDuckGo Knowledge Graph, and the internal Knowledge Vault in parallel (`<= 3.5s` timeout) to ground answers silently without cluttering the UI.
@@ -80,7 +80,7 @@ flowchart TD
     Planner --> Router["Unified Model Router"]
 
     Router -->|"Valid API Key"| Gemini["Google Gemini Streaming (@google/genai)"]
-    Router -->|"Autonomous Fallback"| Nexus["NEXUS v2.0.0 Cognitive Synthesizer"]
+    Router -->|"Autonomous Fallback"| Nexus["NEXUS v1.0.0 Cognitive Synthesizer"]
 
     API --> ImgGen["Image Provider Engine (Cloudflare Workers AI / Pollinations)"]
     ImgGen --> Sharp["Sharp Lanczos3 Upscaler & Watermark"]
@@ -134,7 +134,7 @@ aureli-ai/
 | :--- | :--- |
 | **Framework** | Next.js 15.5 (App Router), React 19, TypeScript 5.8 |
 | **Styling & Motion** | Tailwind CSS 3.4, GSAP 3.15, Lucide Icons, Three.js WebGL |
-| **AI & Reasoning** | `@google/genai` (Gemini 2.5/2.0 Flash), `NEXUS v2.0.0` Autonomous Engine |
+| **AI & Reasoning** | `@google/genai` (Gemini 2.5/2.0 Flash), `NEXUS v1.0.0` Autonomous Engine |
 | **Image Generation** | Cloudflare Workers AI (`@cf/black-forest-labs/flux-1-schnell`), Sharp 0.35 (Lanczos3) |
 | **Database & ORM** | MySQL 8.0+, Prisma ORM 6.19 |
 | **Validation & Security** | Zod 4.1, AES-256-GCM Encryption, Sliding-Window Rate Limiter, CSP/HSTS |
@@ -226,11 +226,11 @@ npm run start
 ## Documentation
 
 - [Architecture & Upgrade Blueprint](docs/AGENT.md)
-- [Implementation Status](docs/IMPLEMENTATION_STATUS.md)
+- [Render Deployment Guide](docs/RENDER_DEPLOYMENT_GUIDE.md)
 
 ---
 
 <div align="center">
   <strong>Architected & Crafted by Sachin Sharma</strong><br/>
-  <sub>AURELI AI • NEXUS v2.0.0</sub>
+  <sub>AURELI AI • NEXUS v1.0.0</sub>
 </div>
